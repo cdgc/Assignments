@@ -1,0 +1,9 @@
+langchain
+langgraph
+langchain-google-genai
+yfinance
+mlflow
+duckduckgo-search
+pydantic
+ddgs
+streamlit

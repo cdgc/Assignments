@@ -1,0 +1,26 @@
+{
+  "company_name": "Tesla",
+  "stock_code": "TSLA",
+  "current_price": 390.82,
+  "price_change_7d": "4.58%",
+  "price_change_30d": "8.38%",
+  "fifty_two_week_high": 498.83,
+  "fifty_two_week_low": 271.0,
+  "news_summary": "Tesla has reported mixed earnings but achieved advancements in AI and robotics, including a significant production milestone with the Cybercab. The company maintains market leadership in electric vehicles (EVs) despite facing demand headwinds and capital-intensive AI expansion. Tesla's mission is to accelerate the world's transition to sustainable energy, building all-electric vehicles, clean energy generation, and storage products. Recent moves suggest Tesla is seeking to accelerate its dominance in the robotics and AI space.",
+  "sentiment": "Neutral",
+  "confidence_score": 0.75,
+  "people_names": [],
+  "places_names": [],
+  "other_companies_referred": [],
+  "related_industries": [
+    "Electric Vehicles",
+    "Artificial Intelligence",
+    "Robotics",
+    "Clean Energy",
+    "Energy Storage",
+    "Automotive"
+  ],
+  "market_implications": "Tesla's stock has shown positive short-term momentum (7-day and 30-day price changes) but remains significantly below its 52-week high, indicating potential for upside. The mixed earnings report and EV demand headwinds suggest ongoing challenges in its core automotive business. However, the company's strong advancements in AI, robotics, and new products like Cybercab, coupled with its long-term focus on sustainable energy, position it for future growth in diversified high-tech sectors. The capital-intensive nature of AI expansion could impact short-term profitability but is crucial for long-term competitive advantage.",
+  "investment_recommendation": "Buy",
+  "recommendation_rationale": "Tesla demonstrates strong market leadership in electric vehicles and is making significant advancements in high-growth sectors like AI and robotics, including a Cybercab production milestone. While facing mixed earnings and EV demand headwinds, the company's long-term mission in sustainable energy and its innovative drive provide substantial growth potential. The stock has shown positive momentum over the past 7 and 30 days and is trading well below its 52-week high, suggesting upside for long-term investors despite potential short-term volatility due to capital-intensive expansion and market challenges."
+}
